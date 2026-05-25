@@ -1,0 +1,13 @@
+[package]
+name = "llm-response-window"
+version = "0.1.0"
+edition = "2021"
+description = "Sliding window of recent LLM responses for context tracking"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/llm-response-window-rs"
+keywords = ["llm", "agent", "window", "context", "responses"]
+categories = ["data-structures"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
+serde_json = "1"
