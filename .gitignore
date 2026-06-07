@@ -1,0 +1,9 @@
+# Compiled output
+/target
+
+# Cargo.lock is not committed for library crates
+Cargo.lock
+
+# Backup and editor files
+**/*.rs.bk
+*.log
